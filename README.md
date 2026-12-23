@@ -75,4 +75,6 @@ Si encuentras errores de instalación:
 2. Actualiza pip: `pip install --upgrade pip`
 3. Instala las dependencias una por una si es necesario
 
----
+## Licencia
+
+Este proyecto está bajo la Licencia MIT. Ver el archivo [`LICENSE`](./LICENSE) para más detalles.
