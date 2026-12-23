@@ -4,9 +4,11 @@ Este proyecto implementa un agente de análisis de sentimiento sobre comentarios
 
 ## Estructura del proyecto
 
-- `src/`: Código fuente principal
-- `tests/`: Pruebas unitarias
-- `.env`: Variables de entorno (no subir a git)
+- `src/`: Código fuente principal (`chat_app.py`, `sentiment.py`, `clean_data.py`, `ingestion.py`, `export.py`, `setup_azure.py`, `test_connection.py`, `env.example`, etc.)
+- `test_installation.py`: Script de verificación de instalación
+- `tweets.csv`: Datos de entrada de ejemplo
+- `results.json`: Resultados generados por el análisis
+- `.env`: Variables de entorno locales (no subir a git)
 - `requirements.txt`: Dependencias
 
 ## Instalación
@@ -24,7 +26,7 @@ Este proyecto implementa un agente de análisis de sentimiento sobre comentarios
 
 3. Configura tus credenciales:
    ```bash
-   cp env.example .env
+   cp src/env.example .env
    # Edita el archivo .env con tus credenciales de Azure
    ```
 
